@@ -1,6 +1,6 @@
 # AuraAI — AI Chatbot SaaS
 
-![TrackWeight Demo](assets/trackweight_demo.png)
+![TrackWeight Demo](assets/trackweight_demo.gif)
 
 A full-stack AI chatbot platform built with FastAPI, React, Supabase, and Stripe.
 
